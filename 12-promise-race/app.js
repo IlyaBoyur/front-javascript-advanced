@@ -5,11 +5,11 @@
 
 function race(promises) {
     return new Promise((resolve, reject) => {
-        return promises.map(p => {
-            return p
-                .then(data => resolve(data))
-                .catch(error => reject(error))
-        });
+        for (p of promises) {
+            p
+            .then(data => resolve(data))
+            .catch(error => reject(error))
+        }
     });
 }
 
