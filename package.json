@@ -1,0 +1,28 @@
+{
+  "name": "15-build",
+  "version": "1.0.0",
+  "description": "NPM build example",
+  "keywords": [
+    "npm",
+    "build"
+  ],
+  "homepage": "https://github.com/IlyaBoyur/front-javascript-advanced#readme",
+  "bugs": {
+    "url": "https://github.com/IlyaBoyur/front-javascript-advanced/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/IlyaBoyur/front-javascript-advanced.git"
+  },
+  "license": "ISC",
+  "author": "Ilya Boyur",
+  "type": "module",
+  "main": "15-build/index.js",
+  "scripts": {
+    "build": "rollup --format=es --file=15-build/bundle.js -- 15-build/index.js",
+    "start": "live-server"
+  },
+  "dependencies": {
+    "rollup": "^4.62.2"
+  }
+}
